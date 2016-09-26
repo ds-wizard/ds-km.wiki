@@ -2,6 +2,7 @@
 
 * [[What is DS KM?]]
 * [[Principles & core ideas]]
+* [[Directory structure]]
 
 **Knowledge Model**
 
