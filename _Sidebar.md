@@ -3,6 +3,7 @@
 * [[What is DS KM?]]
 * [[Principles & core ideas]]
 * [[Directory structure]]
+* [[Contributing]]
 
 **Knowledge Model**
 
