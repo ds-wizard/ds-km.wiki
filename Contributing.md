@@ -1,4 +1,4 @@
-* Read //CONTRIBUTING.md// document
+* Read _CONTRIBUTING.md_ document
 * Follow project [[principles & core ideas]]
 * Respect [[directory structure]]
 * Use [validation](validation-process)
