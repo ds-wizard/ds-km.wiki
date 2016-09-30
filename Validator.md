@@ -9,6 +9,16 @@ Validator tool implements the [[validation process]] and gives information about
 * Dependencies:
   * [jsonschema](https://pypi.python.org/pypi/jsonschema)
 
+## Improvements
+
+Ideas and goals for the future:
+
+* do smaller and simpler tests (even if it means higher computational complexity in total)
+* refactor style (maybe OOP?)
+* validate by older schemas (using `formatversion` attribute)
+* use nicer error messages for `jsonschema` exceptions
+* make some "lang" file with error strings
+
 ## Documentation
 
 Will be soon (when first "full" version of validator will be finished)
