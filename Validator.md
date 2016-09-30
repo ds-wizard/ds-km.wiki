@@ -18,6 +18,7 @@ Ideas and goals for the future:
 * validate by older schemas (using `formatversion` attribute)
 * use nicer error messages for `jsonschema` exceptions
 * make some "lang" file with error strings
+* extension/precondition loop detection
 
 ## Documentation
 
