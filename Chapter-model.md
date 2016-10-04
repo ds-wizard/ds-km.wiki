@@ -104,10 +104,11 @@ Actual possible types of field questions are:
 
 ## Question Pointer
 
+Pointer to question for `insertBefore` attribute of [Question](#question) in localizations.
+
 | Attribute  | Core | Local | Type      | Notes                                                 |
 |------------|:----:|:-----:|-----------|-------------------------------------------------------|
-| chapterid  |   R  |   R   | integer   | [Chapter](#chapter) ID with minimal and maximal value constraint. |
-| questionid |   R  |   R   | integer   | [Question](#question) ID with minimal value 1.                     |
+| questionid |   R  |   R   | integer   | [Question](#question) ID with minimal value 1.        |
 | namespace  |   R  |   R   | namespace | Any namespace (in which question is defined).         |
 
 ## Expert
