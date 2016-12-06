@@ -1,4 +1,4 @@
-Validator tool implements the [[validation process]] and gives information about DS Knowledge Model data validity and interoperability. 
+The Validator tool implements the [[validation process]] and gives information about DS Knowledge Model data validity and interoperability. 
 
 ## Basic information
 
@@ -13,16 +13,16 @@ Validator tool implements the [[validation process]] and gives information about
 
 Ideas and goals for the future:
 
-* do smaller and simpler tests (even if it means higher computational complexity in total)
-* refactor style (maybe OOP?)
-* validate by older schemas (using `formatversion` attribute)
-* use nicer error messages for `jsonschema` exceptions
+* do smaller and simpler tests (even if it means a higher computational complexity in total)
+* refactor the style (maybe OOP?)
+* validate by older schemas (using the `formatversion` attribute)
+* use a nicer error messages for `jsonschema` exceptions
 * make some "lang" file with error strings
 * extension/precondition loop detection
 
 ## Documentation
 
-Will be soon (when first "full" version of validator will be finished)
+Will be soon (when the first "full" version of the validator will be finished)
 
 ## Other resources
 
