@@ -1,8 +1,8 @@
-We use [JSON schema](http://json-schema.org) to describe format of chapter JSON files. In future we might introduce other JSON files with different format but we will again use schema to describe it. 
+We use [JSON schema](http://json-schema.org) to describe the format of chapter JSON files. In future, we might introduce other JSON files with different format, but we will again use a schema to describe it. 
 
-While developing schema we stick with our [[principles & core ideas]]. Using of schema provides not just the way of describing data, but standardized way how to validate (partially) those data. Moreover growing support of JSON schema allows use of standardized tools and libraries for easier implementations.
+While developing the schema, we stick with our [[principles & core ideas]]. Using of the schema provides not just the way of describing data, but a standardized way how to validate (partially) those data. Moreover, the growing support of JSON schema allows the use of standardized tools and libraries for easier implementations.
 
-JSON schema of chapter files is used in our [[Validator]] tool.
+The JSON schema of chapter files is used in our [[Validator]] tool.
 
 ## Resources
 
